@@ -1,0 +1,52 @@
+Board initialized with 7 rows and 7 columns.
+Snake C spawned at (1,1) facing RIGHT with length 1.
+Snake A spawned at (3,1) facing RIGHT with length 1.
+Snake B spawned at (5,1) facing RIGHT with length 1.
+--- Leaderboard ---
+1. A score=0 length=1
+2. B score=0 length=1
+3. C score=0 length=1
+Food placed at (1,2).
+Food placed at (1,3).
+Food placed at (5,2).
+--- Tick 1 ---
+Snake C ate food at (1,2).
+Snake B ate food at (5,2).
+--- Leaderboard ---
+1. B score=1 length=2
+2. C score=1 length=2
+3. A score=0 length=1
+--- Tick 2 ---
+Snake C ate food at (1,3).
+--- Leaderboard ---
+1. C score=2 length=3
+2. B score=1 length=2
+3. A score=0 length=1
+--- Tick 3 ---
+--- Tick 4 ---
+--- Tick 5 ---
+--- Leaderboard ---
+1. C score=2 length=3
+2. B score=1 length=2
+3. A score=0 length=1
+--- Board 7x7 ---
+.......
+....ccC
+.......
+......A
+.......
+.....bB
+.......
+--- Snakes ---
+C RIGHT length=3 score=2: (1,6) (1,5) (1,4)
+A RIGHT length=1 score=0: (3,6)
+B RIGHT length=2 score=1: (5,6) (5,5)
+Board initialized with 3 rows and 3 columns.
+--- Leaderboard ---
+No snakes in the arena.
+--- Snakes ---
+No snakes in the arena.
+--- Board 3x3 ---
+...
+...
+...

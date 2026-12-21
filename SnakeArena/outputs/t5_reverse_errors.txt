@@ -1,0 +1,56 @@
+Board initialized with 5 rows and 7 columns.
+Error: Cell (9,9) is not available.
+Wall placed at (2,2).
+Error: Cell (2,2) is not available.
+Error: Cannot spawn Snake A at (1,1).
+Error: Cannot spawn Snake A at (2,3).
+Snake A spawned at (2,4) facing DOWN with length 2.
+Error: Cannot spawn Snake Z at (1,6).
+Error: Snake A already exists.
+Snake A is now facing LEFT.
+Error: Snake Q not found.
+Snake A is now facing DOWN.
+Snake A reversed and is now facing UP.
+--- Board 5x7 ---
+.......
+....A..
+..#.a..
+.......
+.......
+--- Snakes ---
+A UP length=2 score=0: (1,4) (2,4)
+Snake K spawned at (4,0) facing UP with length 1.
+Snake K is now facing DOWN.
+Snake K reversed and is now facing UP.
+--- Tick 1 ---
+--- Board 5x7 ---
+....A..
+....a..
+..#....
+K......
+.......
+--- Snakes ---
+A UP length=2 score=0: (0,4) (1,4)
+K UP length=1 score=0: (3,0)
+--- Leaderboard ---
+1. A score=0 length=2
+2. K score=0 length=1
+Board initialized with 5 rows and 5 columns.
+Snake N spawned at (2,2) facing RIGHT with length 3.
+Snake N is now facing UP.
+Error: Snake N cannot turn back.
+Snake N is now facing RIGHT.
+--- Tick 1 ---
+Snake N is now facing DOWN.
+Error: Snake N cannot turn back.
+--- Snakes ---
+N DOWN length=3 score=0: (2,3) (2,2) (2,1)
+Snake N reversed and is now facing LEFT.
+--- Board 5x5 ---
+.....
+.....
+.Nnn.
+.....
+.....
+--- Snakes ---
+N LEFT length=3 score=0: (2,1) (2,2) (2,3)

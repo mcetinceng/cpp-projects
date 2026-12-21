@@ -1,0 +1,73 @@
+Board initialized with 6 rows and 6 columns.
+Wall placed at (0,3).
+Snake A spawned at (0,1) facing RIGHT with length 2.
+Snake B spawned at (4,1) facing LEFT with length 5.
+Snake C spawned at (0,5) facing UP with length 2.
+--- Board 6x6 ---
+aA.#.C
+.....c
+......
+......
+.Bbbbb
+......
+Snake B is now facing UP.
+--- Tick 1 ---
+Snake C hit a wall at (-1,5).
+Snake C died with length 2 and score 0.
+Snake B is now facing RIGHT.
+--- Tick 2 ---
+Snake A hit a wall at (0,3).
+Snake A died with length 2 and score 0.
+--- Board 6x6 ---
+.**#.*
+.....*
+......
+.bB...
+.bbb..
+......
+Snake B is now facing DOWN.
+--- Tick 3 ---
+Snake B bit itself at (4,2).
+Snake B died with length 5 and score 0.
+--- Board 6x6 ---
+.**#.*
+.....*
+......
+.**...
+.***..
+......
+--- Snakes ---
+No snakes in the arena.
+--- Leaderboard ---
+No snakes in the arena.
+Board initialized with 4 rows and 4 columns.
+Snake T spawned at (1,0) facing LEFT with length 4.
+Snake T is now facing DOWN.
+--- Tick 1 ---
+Snake T is now facing RIGHT.
+--- Tick 2 ---
+--- Board 4x4 ---
+....
+tt..
+tT..
+....
+Snake T is now facing UP.
+--- Tick 3 ---
+--- Board 4x4 ---
+....
+tT..
+tt..
+....
+Snake T is now facing LEFT.
+--- Tick 4 ---
+Snake T is now facing DOWN.
+--- Tick 5 ---
+Snake T is now facing RIGHT.
+--- Tick 6 ---
+--- Board 4x4 ---
+....
+tt..
+tT..
+....
+--- Snakes ---
+T RIGHT length=4 score=0: (2,1) (2,0) (1,0) (1,1)
