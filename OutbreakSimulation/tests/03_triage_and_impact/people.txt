@@ -1,0 +1,15 @@
+# ID Name Residence Work School
+0 Aylin R:Bursa/Nilufer/A1/D1 W:Uludag/Design/Web -
+1 Halil R:Bursa/Nilufer/A1/D1 - S:Bilgi/Math/M1
+2 Cansu R:Bursa/Nilufer/A1/D2 W:Uludag/Design/Web -
+3 Doruk R:Bursa/Nilufer/A1/D2 - S:Bilgi/Math/M1
+4 Ebru R:Bursa/Nilufer/A2/D1 W:Uludag/Design/Print -
+5 Ferhat R:Bursa/Nilufer/A2/D1 - S:Bilgi/Math/M2
+6 Jale R:Bursa/Osmangazi/K1/D1 W:Uludag/Support/Desk -
+7 Berk R:Bursa/Osmangazi/K1/D1 - S:Bilgi/Physics/P1
+8 Ipek R:Bursa/Osmangazi/K1/D2 W:Uludag/Support/Desk S:Bilgi/Physics/P1
+9 Gizem R:Bursa/Osmangazi/K1/D2 W:Uludag/Design/Print -
+10 Kemal R:Bursa/Nilufer/A2/D1 W:Uludag/Design/Web S:Bilgi/Math/M2
+11 Leyla R:Bursa/Osmangazi/K1/D1 - S:Bilgi/Math/M1
+12 Murat R:Bursa/Nilufer/A1/D2 W:Uludag/Support/Desk -
+13 Nehir R:Bursa/Osmangazi/K1/D2 - S:Bilgi/Physics/P1

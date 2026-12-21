@@ -1,0 +1,15 @@
+# Parameter Value
+INFECT_THRESHOLD 12
+RECOVERY_DAYS 3
+LIFT_DAYS 1
+# Tree Depth LevelName Weight
+R 0 City 0
+R 1 District 2
+R 2 Building 4
+R 3 Flat 9
+W 0 Company 1
+W 1 Department 3
+W 2 Team 6
+S 0 University 1
+S 1 Faculty 2
+S 2 Class 5

@@ -1,0 +1,12 @@
+# GroupId
+R:Bursa/Nilufer/A1/D1
+R:Bursa/Nilufer/A1/D2
+R:Bursa/Nilufer/A2/D1
+R:Bursa/Osmangazi/K1/D1
+R:Bursa/Osmangazi/K1/D2
+W:Uludag/Design/Web
+W:Uludag/Design/Print
+W:Uludag/Support/Desk
+S:Bilgi/Math/M1
+S:Bilgi/Math/M2
+S:Bilgi/Physics/P1

@@ -1,0 +1,47 @@
+Mert moved to R:Ankara/Etimesgut/B1/F1.
+Gul moved to R:Ankara/Etimesgut/B1/F1.
+Jan moved to R:Ankara/Yenimahalle/B10/F1.
+Elif moved to W:Tekno/Sales/East.
+Kaan moved to S:Gazi/Law/L1.
+Bora infected on day 0.
+Bora ignored (INFECTED).
+Bora isolated.
+Risk of Bora: none (INFECTED, isolated)
+Risk of Can: 0 [R:0 W:0 S:0]
+Hande isolated.
+Hande infected on day 0.
+Risk of Nur: 0 [R:0 W:0 S:0]
+Hande released.
+Hande ignored.
+Risk of Nur: 8 [R:8 W:0 S:0]
+Quarantined group R:Ankara/Yenimahalle/B9.
+Nur cannot leave R:Ankara/Yenimahalle/B9 (quarantined).
+Arda cannot move into R:Ankara/Yenimahalle/B9 (quarantined).
+Hande moved to W:Tekno/Dev/Mobile.
+Risk of Ilker: 0 [R:0 W:0 S:0]
+Unknown group R:Ankara/Nowhere.
+R:Ankara/Cankaya is not quarantined.
+Lale infected on day 0.
+Jan infected on day 0.
+Firat infected on day 0.
+Day 1: recovered [] infected [Elif Arda Defne] quarantined [R:Ankara/Etimesgut/B1/F1 R:Ankara/Etimesgut/B1 R:Ankara/Etimesgut R:Ankara/Yenimahalle/B10/F1 R:Ankara/Yenimahalle/B10 R:Ankara/Yenimahalle/B9/F1 R:Ankara/Yenimahalle W:Tekno/Dev/Backend W:Tekno/Dev/Mobile W:Tekno/Dev W:Tekno/Sales/East W:Tekno/Sales] lifted []
+Quarantined group W:Tekno/Sales.
+Day 2: recovered [] infected [Gul Kaan Mert] quarantined [S:Gazi/Law/L1 S:Gazi/Law] lifted []
+Risk of Elif: none (INFECTED)
+Day 3: recovered [Jan Bora Lale Firat Hande] infected [] quarantined [] lifted []
+Day 4: recovered [Elif Arda Defne] infected [] quarantined [] lifted [R:Ankara/Yenimahalle/B9/F1 W:Tekno/Dev/Backend]
+Day 5: recovered [Gul Kaan Mert] infected [] quarantined [] lifted [W:Tekno/Dev/Mobile W:Tekno/Sales/East]
+Day 6: recovered [] infected [] quarantined [] lifted [R:Ankara/Etimesgut/B1/F1 R:Ankara/Yenimahalle/B10/F1 W:Tekno/Dev S:Gazi/Law/L1]
+Risk of Bora: none (RECOVERED, isolated)
+Lifted R:Ankara/Yenimahalle/B9.
+Day 7: recovered [] infected [] quarantined [] lifted []
+Day 8: recovered [] infected [] quarantined [] lifted [R:Ankara/Etimesgut/B1 R:Ankara/Yenimahalle R:Ankara/Yenimahalle/B10 S:Gazi/Law]
+Lale ignored (RECOVERED).
+Risk of Lale: none (RECOVERED)
+Nur isolated.
+Risk of Nur: none (SUSCEPTIBLE, isolated)
+Can infected on day 8.
+Can isolated.
+Quarantined group R:Ankara/Yenimahalle/B9/F2.
+Isolated:
+Top 5:

@@ -1,0 +1,35 @@
+Aylin infected on day 0.
+Ipek infected on day 0.
+Top 20: Nehir:14 Gizem:13 Cansu:11 Jale:11 Murat:11 Halil:10 Kemal:10 Berk:9 Ebru:6 Doruk:5 Leyla:5 Ferhat:3
+Rank of Cansu: 3
+Rank of Aylin: none
+Rank of Nehir: 1
+Kth 1: Nehir:14
+Kth 7: Kemal:10
+Kth 0: none
+Kth 50: none
+Risk of Kemal: 10 [R:2 W:7 S:1]
+Quarantining R:Bursa/Nilufer/A1 would reduce total risk by 47.
+Quarantining W:Uludag/Design would reduce total risk by 43.
+Quarantining S:Bilgi/Physics would reduce total risk by 43.
+Unknown group R:Bursa/Nowhere.
+Quarantined group R:Bursa/Nilufer/A1/D1.
+R:Bursa/Nilufer/A1/D1 is already quarantined.
+Quarantining R:Bursa/Nilufer would reduce total risk by 12.
+Top 20: Nehir:14 Jale:10 Gizem:10 Halil:9 Berk:9 Murat:6 Leyla:5 Kemal:2 Cansu:1 Doruk:1 Ebru:1 Ferhat:1
+Isolated: Nehir Jale
+Top 5: Gizem:10 Halil:9 Berk:9 Murat:6 Leyla:5
+Isolated:
+Cansu ignored.
+Jale released.
+Rank of Jale: 1
+Day 1: recovered [] infected [] quarantined [] lifted []
+Top 20: Jale:10 Gizem:10 Halil:9 Berk:9 Murat:6 Leyla:5 Kemal:2 Cansu:1 Doruk:1 Ebru:1 Ferhat:1
+Rank of Nehir: none
+Kth 3: Halil:9
+Lifted R:Bursa/Nilufer/A1/D1.
+Day 2: recovered [] infected [Gizem] quarantined [R:Bursa/Osmangazi/K1/D2] lifted []
+Top 20: Cansu:10 Halil:9 Kemal:8 Ebru:5 Murat:5 Doruk:4 Ferhat:2 Jale:1
+Rank of Gizem: none
+Ebru isolated.
+Top 20: Cansu:10 Halil:9 Kemal:8 Murat:5 Doruk:4 Ferhat:2 Jale:1

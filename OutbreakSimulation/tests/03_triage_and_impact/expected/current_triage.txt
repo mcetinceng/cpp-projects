@@ -1,0 +1,4 @@
+Kemal:8
+Halil:9 Ferhat:2
+Cansu:10 NULL Doruk:4 Jale:1
+NULL NULL Murat:5 NULL NULL NULL

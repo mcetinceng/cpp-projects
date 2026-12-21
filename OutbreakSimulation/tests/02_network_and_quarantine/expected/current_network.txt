@@ -1,0 +1,54 @@
+R:Ankara count=14 inf=1 freeInf=0
+  Cankaya count=2 inf=1 freeInf=0
+    B3 count=2 inf=1 freeInf=0
+      F1 count=2 inf=1 freeInf=0 quarInf=0
+        #1 Bora RECOVERED ISOLATED
+        #2 Can INFECTED ISOLATED
+  Etimesgut count=5 inf=0 freeInf=0 QUARANTINED
+    B1 count=5 inf=0 freeInf=0
+      F1 count=5 inf=0 freeInf=0 quarInf=0
+        #3 Lale RECOVERED HOME
+        #4 Elif RECOVERED HOME
+        #6 Gul RECOVERED HOME
+        #11 Defne RECOVERED HOME
+        #12 Mert RECOVERED HOME
+  Yenimahalle count=7 inf=0 freeInf=0
+    B10 count=3 inf=0 freeInf=0
+      F1 count=3 inf=0 freeInf=0 quarInf=0
+        #0 Jan RECOVERED
+        #9 Arda RECOVERED
+        #10 Kaan RECOVERED
+    B9 count=4 inf=0 freeInf=0
+      F1 count=1 inf=0 freeInf=0 quarInf=0
+        #5 Firat RECOVERED
+      F10 count=1 inf=0 freeInf=0 quarInf=0
+        #8 Ilker SUSCEPTIBLE
+      F2 count=2 inf=0 freeInf=0 quarInf=0 QUARANTINED (manual)
+        #7 Hande RECOVERED HOME
+        #13 Nur SUSCEPTIBLE ISOLATED
+W:Tekno count=8 inf=0 freeInf=0
+  Dev count=5 inf=0 freeInf=0
+    Backend count=2 inf=0 freeInf=0
+      #0 Jan RECOVERED
+      #5 Firat RECOVERED
+    Mobile count=3 inf=0 freeInf=0
+      #1 Bora RECOVERED ISOLATED
+      #7 Hande RECOVERED HOME
+      #9 Arda RECOVERED
+  Sales count=3 inf=0 freeInf=0 QUARANTINED (manual)
+    East count=3 inf=0 freeInf=0
+      #3 Lale RECOVERED HOME
+      #4 Elif RECOVERED HOME
+      #11 Defne RECOVERED HOME
+S:Gazi count=7 inf=1 freeInf=0
+  Arts count=3 inf=0 freeInf=0
+    A1 count=3 inf=0 freeInf=0
+      #6 Gul RECOVERED HOME
+      #8 Ilker SUSCEPTIBLE
+      #13 Nur SUSCEPTIBLE ISOLATED
+  Law count=4 inf=1 freeInf=0
+    L1 count=4 inf=1 freeInf=0
+      #1 Bora RECOVERED ISOLATED
+      #2 Can INFECTED ISOLATED
+      #10 Kaan RECOVERED
+      #11 Defne RECOVERED HOME

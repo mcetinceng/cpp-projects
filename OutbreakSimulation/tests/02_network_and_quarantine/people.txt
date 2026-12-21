@@ -1,0 +1,15 @@
+# ID Name Residence Work School
+0 Jan R:Ankara/Cankaya/B3/F1 W:Tekno/Dev/Backend -
+1 Bora R:Ankara/Cankaya/B3/F1 W:Tekno/Dev/Mobile S:Gazi/Law/L1
+2 Can R:Ankara/Cankaya/B3/F1 - S:Gazi/Law/L1
+3 Lale R:Ankara/Etimesgut/B1/F1 W:Tekno/Sales/East -
+4 Elif R:Ankara/Etimesgut/B1/F1 - -
+5 Firat R:Ankara/Yenimahalle/B9/F1 W:Tekno/Dev/Backend -
+6 Gul R:Ankara/Yenimahalle/B9/F1 - S:Gazi/Arts/A1
+7 Hande R:Ankara/Yenimahalle/B9/F2 W:Tekno/Sales/East -
+8 Ilker R:Ankara/Yenimahalle/B9/F10 - S:Gazi/Arts/A1
+9 Arda R:Ankara/Yenimahalle/B10/F1 W:Tekno/Dev/Mobile -
+10 Kaan R:Ankara/Yenimahalle/B10/F1 - -
+11 Defne R:Ankara/Etimesgut/B1/F1 W:Tekno/Sales/East S:Gazi/Law/L1
+12 Mert R:Ankara/Cankaya/B3/F1 - -
+13 Nur R:Ankara/Yenimahalle/B9/F2 - S:Gazi/Arts/A1

@@ -1,0 +1,12 @@
+# GroupId (deliberately not in sorted order)
+R:Ankara/Yenimahalle/B9/F2
+R:Ankara/Yenimahalle/B10/F1
+R:Ankara/Cankaya/B3/F1
+R:Ankara/Etimesgut/B1/F1
+R:Ankara/Yenimahalle/B9/F1
+R:Ankara/Yenimahalle/B9/F10
+W:Tekno/Sales/East
+W:Tekno/Dev/Mobile
+W:Tekno/Dev/Backend
+S:Gazi/Law/L1
+S:Gazi/Arts/A1

@@ -1,0 +1,53 @@
+R:Bursa count=14 inf=3 freeInf=1
+  Nilufer count=8 inf=1 freeInf=1
+    A1 count=5 inf=1 freeInf=1
+      D1 count=2 inf=1 freeInf=1 quarInf=0
+        #0 Aylin INFECTED
+        #1 Halil SUSCEPTIBLE
+      D2 count=3 inf=0 freeInf=0 quarInf=0
+        #2 Cansu SUSCEPTIBLE
+        #3 Doruk SUSCEPTIBLE
+        #12 Murat SUSCEPTIBLE
+    A2 count=3 inf=0 freeInf=0
+      D1 count=3 inf=0 freeInf=0 quarInf=0
+        #4 Ebru SUSCEPTIBLE ISOLATED
+        #5 Ferhat SUSCEPTIBLE
+        #10 Kemal SUSCEPTIBLE
+  Osmangazi count=6 inf=2 freeInf=0
+    K1 count=6 inf=2 freeInf=0
+      D1 count=3 inf=0 freeInf=0 quarInf=0
+        #6 Jale SUSCEPTIBLE
+        #7 Berk SUSCEPTIBLE
+        #11 Leyla SUSCEPTIBLE
+      D2 count=3 inf=2 freeInf=0 quarInf=2 QUARANTINED
+        #8 Ipek INFECTED HOME
+        #9 Gizem INFECTED HOME
+        #13 Nehir SUSCEPTIBLE ISOLATED
+W:Uludag count=8 inf=3 freeInf=1
+  Design count=5 inf=2 freeInf=1
+    Print count=2 inf=1 freeInf=0
+      #4 Ebru SUSCEPTIBLE ISOLATED
+      #9 Gizem INFECTED HOME
+    Web count=3 inf=1 freeInf=1
+      #0 Aylin INFECTED
+      #2 Cansu SUSCEPTIBLE
+      #10 Kemal SUSCEPTIBLE
+  Support count=3 inf=1 freeInf=0
+    Desk count=3 inf=1 freeInf=0
+      #6 Jale SUSCEPTIBLE
+      #8 Ipek INFECTED HOME
+      #12 Murat SUSCEPTIBLE
+S:Bilgi count=8 inf=1 freeInf=0
+  Math count=5 inf=0 freeInf=0
+    M1 count=3 inf=0 freeInf=0
+      #1 Halil SUSCEPTIBLE
+      #3 Doruk SUSCEPTIBLE
+      #11 Leyla SUSCEPTIBLE
+    M2 count=2 inf=0 freeInf=0
+      #5 Ferhat SUSCEPTIBLE
+      #10 Kemal SUSCEPTIBLE
+  Physics count=3 inf=1 freeInf=0
+    P1 count=3 inf=1 freeInf=0
+      #7 Berk SUSCEPTIBLE
+      #8 Ipek INFECTED HOME
+      #13 Nehir SUSCEPTIBLE ISOLATED
